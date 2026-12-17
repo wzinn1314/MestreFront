@@ -516,75 +516,75 @@ window.MDL = {
       "itens": [
         {
           "id": "beb-cajuina-1l",
-          "nome": "Cajuína · 400 ml",
-          "desc": "Porção de 400 ml. Imagem ilustrativa.",
-          "preco": 8,
+          "nome": "Cajuína · 1 L",
+          "desc": "Refrigerante Cajuína. Garrafa de 1 litro.",
+          "preco": 11.9,
           "imagem": "assets/lanches/beb-cajuina-1l.jpg",
-          "imagemAlt": "Imagem ilustrativa de Cajuína · 400 ml"
+          "imagemAlt": "Imagem ilustrativa de Cajuína · 1 L"
         },
         {
           "id": "beb-cajuina-350",
-          "nome": "Cajuína · 400 ml",
-          "desc": "Porção de 400 ml. Imagem ilustrativa.",
-          "preco": 8,
+          "nome": "Cajuína · lata 350 ml",
+          "desc": "Refrigerante Cajuína. Lata de 350 ml.",
+          "preco": 6.99,
           "imagem": "assets/lanches/beb-cajuina-350-lata.jpg",
-          "imagemAlt": "Imagem ilustrativa de Cajuína · 400 ml"
+          "imagemAlt": "Imagem ilustrativa de Cajuína · lata 350 ml"
         },
         {
           "id": "beb-guarana-1l",
-          "nome": "Guaraná · 400 ml",
-          "desc": "Porção de 400 ml. Imagem ilustrativa.",
-          "preco": 8,
+          "nome": "Guaraná · 1 L",
+          "desc": "Refrigerante Guaraná. Garrafa de 1 litro.",
+          "preco": 8.99,
           "imagem": "assets/lanches/beb-guarana-1l.jpg",
-          "imagemAlt": "Imagem ilustrativa de Guaraná · 400 ml"
+          "imagemAlt": "Imagem ilustrativa de Guaraná · 1 L"
         },
         {
           "id": "beb-guarana-200",
-          "nome": "Guaraná · 400 ml",
-          "desc": "Porção de 400 ml. Imagem ilustrativa.",
-          "preco": 8,
+          "nome": "Guaraná · 200 ml",
+          "desc": "Refrigerante Guaraná. Garrafa de 200 ml.",
+          "preco": 3.5,
           "imagem": "assets/lanches/beb-guarana-200.jpg",
-          "imagemAlt": "Imagem ilustrativa de Guaraná · 400 ml"
+          "imagemAlt": "Imagem ilustrativa de Guaraná · 200 ml"
         },
         {
           "id": "beb-guarana-350",
-          "nome": "Guaraná · 400 ml",
-          "desc": "Porção de 400 ml. Imagem ilustrativa.",
-          "preco": 8,
+          "nome": "Guaraná · lata 350 ml",
+          "desc": "Refrigerante Guaraná. Lata de 350 ml.",
+          "preco": 5.99,
           "imagem": "assets/lanches/beb-guarana-350.jpg",
-          "imagemAlt": "Imagem ilustrativa de Guaraná · 400 ml"
+          "imagemAlt": "Imagem ilustrativa de Guaraná · lata 350 ml"
         },
         {
           "id": "beb-pepsi-1l",
-          "nome": "Pepsi · 400 ml",
-          "desc": "Porção de 400 ml. Imagem ilustrativa.",
-          "preco": 8,
+          "nome": "Pepsi · 1 L",
+          "desc": "Refrigerante Pepsi. Garrafa de 1 litro.",
+          "preco": 8.99,
           "imagem": "assets/lanches/beb-pepsi-1l.jpg",
-          "imagemAlt": "Imagem ilustrativa de Pepsi · 400 ml"
+          "imagemAlt": "Imagem ilustrativa de Pepsi · 1 L"
         },
         {
           "id": "beb-pepsi-200",
-          "nome": "Pepsi · 400 ml",
-          "desc": "Porção de 400 ml. Imagem ilustrativa.",
-          "preco": 8,
+          "nome": "Pepsi · 200 ml",
+          "desc": "Refrigerante Pepsi. Garrafa de 200 ml.",
+          "preco": 3.5,
           "imagem": "assets/lanches/beb-pepsi-200.jpg",
-          "imagemAlt": "Imagem ilustrativa de Pepsi · 400 ml"
+          "imagemAlt": "Imagem ilustrativa de Pepsi · 200 ml"
         },
         {
           "id": "beb-sukita-200",
-          "nome": "Sukita · 400 ml",
-          "desc": "Porção de 400 ml. Imagem ilustrativa.",
-          "preco": 8,
+          "nome": "Sukita · 200 ml",
+          "desc": "Refrigerante Sukita. Garrafa de 200 ml.",
+          "preco": 3.5,
           "imagem": "assets/lanches/beb-sukita-200.jpg",
-          "imagemAlt": "Imagem ilustrativa de Sukita · 400 ml"
+          "imagemAlt": "Imagem ilustrativa de Sukita · 200 ml"
         },
         {
           "id": "beb-fanta",
-          "nome": "Fanta · 400 ml",
-          "desc": "Porção de 400 ml. Imagem ilustrativa.",
-          "preco": 8,
+          "nome": "Fanta · lata 350 ml",
+          "desc": "Refrigerante Fanta. Lata de 350 ml.",
+          "preco": 6.99,
           "imagem": "assets/lanches/beb-fanta.jpg",
-          "imagemAlt": "Imagem ilustrativa de Fanta · 400 ml"
+          "imagemAlt": "Imagem ilustrativa de Fanta · lata 350 ml"
         },
         {
           "id": "beb-coca",
@@ -612,27 +612,27 @@ window.MDL = {
         },
         {
           "id": "beb-sprite",
-          "nome": "Sprite · 400 ml",
-          "desc": "Porção de 400 ml. Imagem ilustrativa.",
-          "preco": 8,
+          "nome": "Sprite · lata 350 ml",
+          "desc": "Refrigerante Sprite. Lata de 350 ml.",
+          "preco": 5.99,
           "imagem": "assets/lanches/beb-sprite.jpg",
-          "imagemAlt": "Imagem ilustrativa de Sprite · 400 ml"
+          "imagemAlt": "Imagem ilustrativa de Sprite · lata 350 ml"
         },
         {
           "id": "beb-skinka",
-          "nome": "Skinka · 400 ml",
-          "desc": "Porção de 400 ml. Imagem ilustrativa.",
-          "preco": 8,
+          "nome": "Skinka · 450 ml",
+          "desc": "Refrigerante Skinka. 450 ml.",
+          "preco": 5.99,
           "imagem": "assets/lanches/beb-skinka.jpg",
-          "imagemAlt": "Imagem ilustrativa de Skinka · 400 ml"
+          "imagemAlt": "Imagem ilustrativa de Skinka · 450 ml"
         },
         {
           "id": "beb-agua",
-          "nome": "Água · 400 ml",
-          "desc": "Porção de 400 ml. Imagem ilustrativa.",
-          "preco": 8,
+          "nome": "Água · 500 ml",
+          "desc": "Porção de 500 ml. Imagem ilustrativa.",
+          "preco": 2.5,
           "imagem": "assets/lanches/beb-agua.jpg",
-          "imagemAlt": "Imagem ilustrativa de Água · 400 ml"
+          "imagemAlt": "Imagem ilustrativa de água · 500 ml"
         },
         {
           "id": "beb-suco-acerola",
